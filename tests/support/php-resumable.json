@@ -1,0 +1,1379 @@
+{
+    "php": "8.2.34",
+    "cleanFilename": [
+        {
+            "filename": "my photo (1).jpg",
+            "clean": "my_photo_1_.jpg"
+        },
+        {
+            "filename": "../../../etc/passwd",
+            "clean": "etc_passwd"
+        },
+        {
+            "filename": "..\\..\\windows\\system.ini",
+            "clean": "windows_system.ini"
+        },
+        {
+            "filename": "a..b",
+            "clean": "ab"
+        },
+        {
+            "filename": "....",
+            "clean": ""
+        },
+        {
+            "filename": ".../x",
+            "clean": ".x"
+        },
+        {
+            "filename": "..././",
+            "clean": "_"
+        },
+        {
+            "filename": ".\\./",
+            "clean": "._._"
+        },
+        {
+            "filename": "été.txt",
+            "clean": "_t_.txt"
+        },
+        {
+            "filename": "été  été.txt",
+            "clean": "_t_t_.txt"
+        },
+        {
+            "filename": "file name.tar.gz",
+            "clean": "file_name.tar.gz"
+        },
+        {
+            "filename": "",
+            "clean": ""
+        },
+        {
+            "filename": ".",
+            "clean": "."
+        },
+        {
+            "filename": "..",
+            "clean": ""
+        },
+        {
+            "filename": "...",
+            "clean": "."
+        },
+        {
+            "filename": "/abs/path.txt",
+            "clean": "_abs_path.txt"
+        },
+        {
+            "filename": "a/b/c.txt",
+            "clean": "a_b_c.txt"
+        },
+        {
+            "filename": "UPPER.TXT",
+            "clean": "UPPER.TXT"
+        },
+        {
+            "filename": "under_score-dash.ext",
+            "clean": "under_score-dash.ext"
+        },
+        {
+            "filename": "tab\tname",
+            "clean": "tab_name"
+        },
+        {
+            "filename": "new\nline",
+            "clean": "new_line"
+        },
+        {
+            "filename": "日本語.png",
+            "clean": "_.png"
+        },
+        {
+            "filename": "a+b=c.txt",
+            "clean": "a_b_c.txt"
+        },
+        {
+            "filename": "@bltmp/x",
+            "clean": "_bltmp_x"
+        },
+        {
+            "filename": "x.part1",
+            "clean": "x.part1"
+        },
+        {
+            "filename": ".....//",
+            "clean": "._"
+        },
+        {
+            "filename": "..%2F",
+            "clean": "_2F"
+        },
+        {
+            "filename": "a b  c",
+            "clean": "a_b_c"
+        },
+        {
+            "filename": " é ",
+            "clean": "_"
+        },
+        {
+            "filename": "😀.png",
+            "clean": "_.png"
+        },
+        {
+            "filename": "a__b",
+            "clean": "a__b"
+        },
+        {
+            "filename": "_",
+            "clean": "_"
+        },
+        {
+            "filename": "-",
+            "clean": "-"
+        },
+        {
+            "filename": "a\\b",
+            "clean": "a_b"
+        },
+        {
+            "filename": ". .",
+            "clean": "._."
+        },
+        {
+            "filename": ".. /x",
+            "clean": "_x"
+        },
+        {
+            "filename": "ordered-identifier",
+            "clean": "ordered-identifier"
+        },
+        {
+            "filename": "my id/../x",
+            "clean": "my_id_x"
+        },
+        {
+            "filename": "1234-photojpg",
+            "clean": "1234-photojpg"
+        },
+        {
+            "filename": "a.b.c.d",
+            "clean": "a.b.c.d"
+        },
+        {
+            "filename": "..a..b..",
+            "clean": "ab"
+        },
+        {
+            "filename": ". ./",
+            "clean": "._._"
+        },
+        {
+            "filename": ".\\..\\",
+            "clean": "._"
+        }
+    ],
+    "integers": [
+        {
+            "value": "1",
+            "integer": 1
+        },
+        {
+            "value": "0",
+            "integer": 0
+        },
+        {
+            "value": "10",
+            "integer": 10
+        },
+        {
+            "value": "-1",
+            "integer": -1
+        },
+        {
+            "value": "+3",
+            "integer": 3
+        },
+        {
+            "value": " 4",
+            "integer": 4
+        },
+        {
+            "value": "5 ",
+            "integer": 5
+        },
+        {
+            "value": "1abc",
+            "integer": 1
+        },
+        {
+            "value": "abc",
+            "integer": 0
+        },
+        {
+            "value": "",
+            "integer": 0
+        },
+        {
+            "value": "1.9",
+            "integer": 1
+        },
+        {
+            "value": "-1.9",
+            "integer": -1
+        },
+        {
+            "value": "1e3",
+            "integer": 1000
+        },
+        {
+            "value": "0x1A",
+            "integer": 0
+        },
+        {
+            "value": "007",
+            "integer": 7
+        },
+        {
+            "value": "9223372036854775807",
+            "integer": 9223372036854775807
+        },
+        {
+            "value": "9223372036854775808",
+            "integer": 9223372036854775807
+        },
+        {
+            "value": "1e100",
+            "integer": 9223372036854775807
+        },
+        {
+            "value": " ",
+            "integer": 0
+        },
+        {
+            "value": ".5",
+            "integer": 0
+        },
+        {
+            "value": "--1",
+            "integer": 0
+        },
+        {
+            "value": "1 2",
+            "integer": 1
+        },
+        {
+            "value": "\t7",
+            "integer": 7
+        },
+        {
+            "value": "１",
+            "integer": 0
+        }
+    ],
+    "extensions": [
+        {
+            "name": "@bltmp/photo.jpg",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/photo.JPG",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.jpeg",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.png",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.gif",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.webp",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.avif",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.svg",
+            "isImage": false,
+            "isSvg": true
+        },
+        {
+            "name": "@bltmp/a.SVG",
+            "isImage": false,
+            "isSvg": true
+        },
+        {
+            "name": "@bltmp/a.pdf",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.png.txt",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/.png",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/dir.png/file",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.png/",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.svgz",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.bmp",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.tiff",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": "photo.png",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "",
+            "isImage": false,
+            "isSvg": false
+        },
+        {
+            "name": ".svg",
+            "isImage": false,
+            "isSvg": true
+        },
+        {
+            "name": "a.b.svg",
+            "isImage": false,
+            "isSvg": true
+        },
+        {
+            "name": "@bltmp/dir.svg/",
+            "isImage": false,
+            "isSvg": true
+        },
+        {
+            "name": "@bltmp/a.Jpeg",
+            "isImage": true,
+            "isSvg": false
+        },
+        {
+            "name": "@bltmp/a.jpg ",
+            "isImage": false,
+            "isSvg": false
+        }
+    ],
+    "naturalOrder": [
+        {
+            "set": "numbers",
+            "names": [
+                "f.part10",
+                "f.part9",
+                "f.part1",
+                "f.part2",
+                "f.part100",
+                "f.part0",
+                "f.part-1",
+                "f.part-2",
+                "f.part-10",
+                "f.part11",
+                "f.part20",
+                "f.part19",
+                "f.part3"
+            ],
+            "sorted": [
+                "f.part-1",
+                "f.part-2",
+                "f.part-10",
+                "f.part0",
+                "f.part1",
+                "f.part2",
+                "f.part3",
+                "f.part9",
+                "f.part10",
+                "f.part11",
+                "f.part19",
+                "f.part20",
+                "f.part100"
+            ]
+        },
+        {
+            "set": "paths",
+            "names": [
+                "id-10/f.txt.part2",
+                "id-10/f.txt.part10",
+                "id-10/f.txt.part1",
+                "id-10/f.txt.part12",
+                "id-10/f.txt.part9"
+            ],
+            "sorted": [
+                "id-10/f.txt.part1",
+                "id-10/f.txt.part2",
+                "id-10/f.txt.part9",
+                "id-10/f.txt.part10",
+                "id-10/f.txt.part12"
+            ]
+        },
+        {
+            "set": "exotic",
+            "names": [
+                "f.part1",
+                "f.part01",
+                "f.part001",
+                "f.part1a",
+                "f.part1.part2",
+                "f.part1.part10",
+                "f.partial",
+                "f.part 2",
+                "f.part2",
+                "f.part",
+                "f.part1.5",
+                "f.part1.10",
+                "f.part1.9",
+                "f.part007",
+                "f.part7b",
+                "f.part7a",
+                "f.partA",
+                "f.parta",
+                "f.part_1",
+                "f.part00",
+                "f.part0",
+                "f.part0a",
+                "f.part  3",
+                "f.part10",
+                "f.part9",
+                "f.part1.05",
+                "f.part1.5a",
+                "f.part05",
+                "f.part5",
+                "f.part50",
+                "f.part1 0"
+            ],
+            "sorted": [
+                "f.part",
+                "f.part0",
+                "f.part0a",
+                "f.part00",
+                "f.part001",
+                "f.part007",
+                "f.part01",
+                "f.part05",
+                "f.part1",
+                "f.part1 0",
+                "f.part1.05",
+                "f.part1.5",
+                "f.part1.5a",
+                "f.part1.9",
+                "f.part1.10",
+                "f.part1.part2",
+                "f.part1.part10",
+                "f.part1a",
+                "f.part 2",
+                "f.part2",
+                "f.part  3",
+                "f.part5",
+                "f.part7a",
+                "f.part7b",
+                "f.part9",
+                "f.part10",
+                "f.part50",
+                "f.partA",
+                "f.part_1",
+                "f.parta",
+                "f.partial"
+            ]
+        },
+        {
+            "set": "leading",
+            "names": [
+                "007",
+                "07",
+                "7",
+                "0",
+                "00",
+                "08a",
+                "0.5",
+                "00.5",
+                "1",
+                "010",
+                "10",
+                "0a",
+                "a0",
+                "000",
+                " 1",
+                "1 ",
+                "01",
+                "9",
+                "0 1",
+                "00a",
+                "-1",
+                "1-",
+                " ",
+                "  ",
+                "\t2",
+                "2",
+                "é",
+                "e",
+                "Z",
+                "z"
+            ],
+            "sorted": [
+                " ",
+                "  ",
+                "-1",
+                "0",
+                "00",
+                "000",
+                "0 1",
+                "0.5",
+                "00.5",
+                "0a",
+                "00a",
+                "1",
+                " 1",
+                "01",
+                "1 ",
+                "1-",
+                "\t2",
+                "2",
+                "007",
+                "07",
+                "7",
+                "08a",
+                "9",
+                "010",
+                "10",
+                "Z",
+                "a0",
+                "e",
+                "z",
+                "é"
+            ]
+        }
+    ],
+    "cases": {
+        "configDefaults": {
+            "result": [
+                524288,
+                200,
+                200
+            ]
+        },
+        "configUploadEndpointMissing": {
+            "error": {
+                "name": "RuntimeException",
+                "message": "uploadEndpoint is not configured. Set it in params.php under blackcube/resumable."
+            }
+        },
+        "configPreviewEndpointMissing": {
+            "error": {
+                "name": "RuntimeException",
+                "message": "previewEndpoint is not configured. Set it in params.php under blackcube/resumable."
+            }
+        },
+        "configDeleteEndpointMissing": {
+            "error": {
+                "name": "RuntimeException",
+                "message": "deleteEndpoint is not configured. Set it in params.php under blackcube/resumable."
+            }
+        },
+        "configGetters": {
+            "result": [
+                1048576,
+                "/upload",
+                "/upload/preview",
+                "/upload/delete",
+                "@app/icons/",
+                320,
+                240
+            ]
+        },
+        "getTmpPrefix": {
+            "result": "@bltmp"
+        },
+        "chunkExistsMissing": {
+            "result": false
+        },
+        "saveChunk": {
+            "result": [
+                "id-1/",
+                "id-1/f.txt.part1"
+            ]
+        },
+        "chunkExistsPresent": {
+            "result": true
+        },
+        "chunkExistsOtherNumber": {
+            "result": false
+        },
+        "chunkExistsOtherFilename": {
+            "result": false
+        },
+        "saveChunkDirtyIdentifier": {
+            "result": [
+                "id-1/",
+                "id-1/f.txt.part1",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "chunkExistsDirtyIdentifier": {
+            "result": true
+        },
+        "saveChunkZeroAndNegative": {
+            "result": [
+                "id-1/",
+                "id-1/f.txt.part1",
+                "id-2/",
+                "id-2/f.txt.part-1",
+                "id-2/f.txt.part0",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "saveChunkOverwrites": {
+            "result": "CCCC"
+        },
+        "saveChunkRawFilename": {
+            "result": [
+                "id-1/",
+                "id-1/f.txt.part1",
+                "id-2/",
+                "id-2/f.txt.part-1",
+                "id-2/f.txt.part0",
+                "id-3/",
+                "id-3/my file (1).txt.part1",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "saveChunkFilenameWithSlash": {
+            "result": [
+                "id-1/",
+                "id-1/f.txt.part1",
+                "id-2/",
+                "id-2/f.txt.part-1",
+                "id-2/f.txt.part0",
+                "id-3/",
+                "id-3/my file (1).txt.part1",
+                "id-4/",
+                "id-4/sub/",
+                "id-4/sub/f.txt.part1",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "saveChunkFilenameClimbingOnce": {
+            "result": [
+                "escape.txt.part1",
+                "id-1/",
+                "id-1/f.txt.part1",
+                "id-2/",
+                "id-2/f.txt.part-1",
+                "id-2/f.txt.part0",
+                "id-3/",
+                "id-3/my file (1).txt.part1",
+                "id-4/",
+                "id-4/sub/",
+                "id-4/sub/f.txt.part1",
+                "id-5/",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "saveChunkFilenameClimbingOut": {
+            "error": {
+                "name": "PathTraversalDetected",
+                "message": "Path traversal detected: id-6/../../escape.txt.part1"
+            }
+        },
+        "saveChunkFilenameClimbingOutTree": {
+            "result": [
+                "escape.txt.part1",
+                "id-1/",
+                "id-1/f.txt.part1",
+                "id-2/",
+                "id-2/f.txt.part-1",
+                "id-2/f.txt.part0",
+                "id-3/",
+                "id-3/my file (1).txt.part1",
+                "id-4/",
+                "id-4/sub/",
+                "id-4/sub/f.txt.part1",
+                "id-5/",
+                "id-6/",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "saveChunkEmptyIdentifier": {
+            "result": [
+                "escape.txt.part1",
+                "f.txt.part1",
+                "id-1/",
+                "id-1/f.txt.part1",
+                "id-2/",
+                "id-2/f.txt.part-1",
+                "id-2/f.txt.part0",
+                "id-3/",
+                "id-3/my file (1).txt.part1",
+                "id-4/",
+                "id-4/sub/",
+                "id-4/sub/f.txt.part1",
+                "id-5/",
+                "id-6/",
+                "my_id_x/",
+                "my_id_x/f.txt.part1"
+            ]
+        },
+        "chunkExistsEmptyIdentifier": {
+            "result": true
+        },
+        "isCompleteZero": {
+            "result": false
+        },
+        "isCompleteNegative": {
+            "result": false
+        },
+        "isCompleteNothing": {
+            "result": false
+        },
+        "isCompleteTwoOfThree": {
+            "result": false
+        },
+        "isCompleteTwoOfTwo": {
+            "result": true
+        },
+        "isCompleteThreeOfThree": {
+            "result": true
+        },
+        "isCompleteWithoutTheFirst": {
+            "result": false
+        },
+        "isCompleteOtherFilename": {
+            "result": false
+        },
+        "assembleOrdered": {
+            "result": [
+                "ordered.txt",
+                "FIRST-SECOND-TENTH",
+                [
+                    "ordered.txt"
+                ]
+            ]
+        },
+        "assembleIgnoresOther": {
+            "result": [
+                "wanted.txt",
+                "WANTED-1WANTED-2",
+                [
+                    "ordered.txt",
+                    "wanted.txt"
+                ]
+            ]
+        },
+        "assembleNumbers": {
+            "result": [
+                "n.txt",
+                "-1|-2|0|1|2|3|9|10|11|12|100|"
+            ]
+        },
+        "assembleNoChunks": {
+            "result": [
+                "empty.txt",
+                true,
+                0,
+                [
+                    "empty.txt",
+                    "n.txt",
+                    "ordered.txt",
+                    "wanted.txt"
+                ]
+            ]
+        },
+        "assembleDirtyFilename": {
+            "result": [
+                "my_file_1_.txt",
+                "MY-FILE",
+                [
+                    "empty.txt",
+                    "my_file_1_.txt",
+                    "n.txt",
+                    "ordered.txt",
+                    "wanted.txt"
+                ]
+            ]
+        },
+        "assembleOverExisting": {
+            "result": [
+                "over.txt",
+                "NEW"
+            ]
+        },
+        "assemblePrefixSharing": {
+            "result": [
+                "a.txt",
+                "A1|X1|X2|A2|P1|"
+            ]
+        },
+        "assembleFilenameWithSlash": {
+            "result": [
+                "sub_f.txt",
+                0,
+                [
+                    "a.txt",
+                    "empty.txt",
+                    "my_file_1_.txt",
+                    "n.txt",
+                    "ordered.txt",
+                    "over.txt",
+                    "sub_f.txt",
+                    "wanted.txt"
+                ]
+            ]
+        },
+        "assembleTwice": {
+            "result": [
+                "ordered.txt",
+                0
+            ]
+        },
+        "assembleDirtyIdentifier": {
+            "result": [
+                "d.txt",
+                "D1",
+                [
+                    "a.txt",
+                    "d.txt",
+                    "empty.txt",
+                    "my_file_1_.txt",
+                    "n.txt",
+                    "ordered.txt",
+                    "over.txt",
+                    "sub_f.txt",
+                    "wanted.txt"
+                ]
+            ]
+        },
+        "assembleBinary": {
+            "result": [
+                "b.bin",
+                true
+            ]
+        },
+        "assembleEmptyFilename": {
+            "error": {
+                "name": "UnableToWriteFile",
+                "message": "Unable to write file at location: . file_put_contents({root}/assemble/bltmp/): Failed to open stream: Is a directory"
+            }
+        },
+        "assembleEmptyFilenameTree": {
+            "result": [
+                "a.txt",
+                "b.bin",
+                "d.txt",
+                "empty.txt",
+                "my_file_1_.txt",
+                "n.txt",
+                "ordered.txt",
+                "over.txt",
+                "sub_f.txt",
+                "void/",
+                "void/.part1",
+                "wanted.txt"
+            ]
+        },
+        "fileExistsPresent": {
+            "result": true
+        },
+        "fileExistsMissing": {
+            "result": false
+        },
+        "fileExistsUnknownAlias": {
+            "result": false
+        },
+        "fileExistsWithoutAlias": {
+            "result": false
+        },
+        "fileExistsAliasAlone": {
+            "result": false
+        },
+        "fileExistsDirectory": {
+            "result": false
+        },
+        "fileExistsOtherAlias": {
+            "result": true
+        },
+        "fileExistsClimbingOut": {
+            "error": {
+                "name": "PathTraversalDetected",
+                "message": "Path traversal detected: ../outside.txt"
+            }
+        },
+        "deleteTmpFile": {
+            "result": false
+        },
+        "deleteTmpFileMissing": {
+            "result": null
+        },
+        "deleteTmpFileOtherAlias": {
+            "error": {
+                "name": "InvalidArgumentException",
+                "message": "Can only delete temporary files"
+            }
+        },
+        "deleteTmpFileOtherAliasKept": {
+            "result": true
+        },
+        "deleteTmpFileWithoutAlias": {
+            "error": {
+                "name": "InvalidArgumentException",
+                "message": "Can only delete temporary files"
+            }
+        },
+        "deleteTmpFileWithoutAliasKept": {
+            "result": true
+        },
+        "deleteTmpFileAliasAlone": {
+            "error": {
+                "name": "InvalidArgumentException",
+                "message": "Can only delete temporary files"
+            }
+        },
+        "deleteTmpFileAliasAndSlash": {
+            "result": null
+        },
+        "deleteTmpFileLongerAlias": {
+            "error": {
+                "name": "InvalidArgumentException",
+                "message": "Can only delete temporary files"
+            }
+        },
+        "deleteTmpFileUnknownAlias": {
+            "error": {
+                "name": "InvalidArgumentException",
+                "message": "Can only delete temporary files"
+            }
+        },
+        "deleteTmpFileClimbingOut": {
+            "error": {
+                "name": "PathTraversalDetected",
+                "message": "Path traversal detected: ../outside.txt"
+            }
+        },
+        "deleteTmpFileClimbingInside": {
+            "result": false
+        },
+        "deleteTmpFileInSubfolder": {
+            "result": false
+        },
+        "deleteTmpFileDirectory": {
+            "result": [
+                true,
+                true
+            ]
+        },
+        "deleteTmpFileEmpty": {
+            "error": {
+                "name": "InvalidArgumentException",
+                "message": "Can only delete temporary files"
+            }
+        },
+        "deleteTree": {
+            "result": [
+                "dir/",
+                "dir/inside.txt",
+                "sub/"
+            ]
+        }
+    },
+    "requests": {
+        "testWithoutParameters": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "testWithoutIdentifier": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "testWithoutFilename": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "testWithoutChunkNumber": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "testIdentifierAsList": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "testAbsent": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "uploadFirstOfTwo": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "testPresent": {
+            "status": 200,
+            "headers": [],
+            "body": ""
+        },
+        "testSecondAbsent": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "testChunkNumberNotANumber": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "testChunkNumberWithText": {
+            "status": 200,
+            "headers": [],
+            "body": ""
+        },
+        "testEmptyIdentifier": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "testEmptyFilename": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "uploadFirstAgainIsIgnored": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "uploadFirstAgainIsIgnoredContent": {
+            "result": "FIRST-"
+        },
+        "uploadSecondOfTwo": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"test.txt\"}"
+        },
+        "uploadSecondOfTwoContent": {
+            "result": "FIRST-SECOND"
+        },
+        "uploadSecondOfTwoTree": {
+            "result": [
+                "test.txt"
+            ]
+        },
+        "uploadSingle": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"small.txt\"}"
+        },
+        "uploadSingleAgain": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"small.txt\"}"
+        },
+        "uploadSingleAgainContent": {
+            "result": "AGAIN"
+        },
+        "uploadDirtyFilename": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"etc_passwd\"}"
+        },
+        "uploadSpacedFilename": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "testSpacedFilename": {
+            "status": 200,
+            "headers": [],
+            "body": ""
+        },
+        "testSpacedFilenameClean": {
+            "status": 200,
+            "headers": [],
+            "body": ""
+        },
+        "uploadSpacedFilenameTree": {
+            "result": [
+                "etc_passwd",
+                "r-4/",
+                "r-4/my_photo_1_.jpg.part1",
+                "small.txt",
+                "test.txt"
+            ]
+        },
+        "uploadWithoutFile": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadWithoutIdentifier": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadWithoutFilename": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadWithoutChunkNumber": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadWithoutTotalChunks": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadWithoutChunkSize": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"nosize.txt\"}"
+        },
+        "uploadUnparsedBody": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadEmptyBody": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadTotalChunksZero": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "uploadTotalChunksNotANumber": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "uploadChunkBeyondTotal": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "uploadChunkNumberNotANumber": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":false,\"finalFilename\":null}"
+        },
+        "uploadEmptyChunk": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"void.txt\"}"
+        },
+        "uploadEmptyChunkSize": {
+            "result": 0
+        },
+        "uploadByPut": {
+            "status": 200,
+            "headers": {
+                "content-type": "application/json; charset=UTF-8"
+            },
+            "body": "{\"complete\":true,\"finalFilename\":\"put.txt\"}"
+        },
+        "uploadByDeleteWithoutBody": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "uploadTree": {
+            "result": [
+                "etc_passwd",
+                "nosize.txt",
+                "put.txt",
+                "r-10/",
+                "r-10/zeroth.txt.part0",
+                "r-4/",
+                "r-4/my_photo_1_.jpg.part1",
+                "r-7/",
+                "r-7/zero.txt.part1",
+                "r-8/",
+                "r-8/nan.txt.part1",
+                "r-9/",
+                "r-9/beyond.txt.part5",
+                "small.txt",
+                "test.txt",
+                "void.txt"
+            ]
+        },
+        "uploadFilenameCleanedToNothing": {
+            "error": {
+                "name": "UnableToWriteFile",
+                "message": "Unable to write file at location: . file_put_contents({root}/requests/bltmp/): Failed to open stream: Is a directory"
+            }
+        },
+        "uploadFilenameCleanedToNothingTree": {
+            "result": [
+                "etc_passwd",
+                "nosize.txt",
+                "put.txt",
+                "r-10/",
+                "r-10/zeroth.txt.part0",
+                "r-13/",
+                "r-13/.part1",
+                "r-4/",
+                "r-4/my_photo_1_.jpg.part1",
+                "r-7/",
+                "r-7/zero.txt.part1",
+                "r-8/",
+                "r-8/nan.txt.part1",
+                "r-9/",
+                "r-9/beyond.txt.part5",
+                "small.txt",
+                "test.txt",
+                "void.txt"
+            ]
+        },
+        "deleteExisting": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "deleteExistingGone": {
+            "result": false
+        },
+        "deleteAgain": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "deleteMissing": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "deleteWithoutName": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "deleteEmptyName": {
+            "status": 400,
+            "headers": [],
+            "body": ""
+        },
+        "deleteOtherAlias": {
+            "status": 403,
+            "headers": [],
+            "body": ""
+        },
+        "deleteOtherAliasKept": {
+            "result": true
+        },
+        "deleteClimbingOut": {
+            "status": 403,
+            "headers": [],
+            "body": ""
+        },
+        "deleteWithoutAlias": {
+            "status": 403,
+            "headers": [],
+            "body": ""
+        },
+        "deleteAliasAlone": {
+            "status": 403,
+            "headers": [],
+            "body": ""
+        },
+        "deleteUnknownAlias": {
+            "status": 403,
+            "headers": [],
+            "body": ""
+        },
+        "deleteInSubfolder": {
+            "status": 204,
+            "headers": [],
+            "body": ""
+        },
+        "deleteInSubfolderGone": {
+            "result": false
+        }
+    }
+}
