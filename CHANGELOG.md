@@ -13,7 +13,7 @@ All notable changes to this project will be documented in this file.
   stored under.
 - Routes: `resumable_upload_handler` (the test of a chunk, the upload of a chunk) and `resumable_delete_handler`, for
   an axum application that mounts them itself, with the feature `axum`.
-- Order: `natsort()`, the natural order of PHP.
+- Order: the chunks are assembled in the natural order of PHP, `php_natsort()` of `blackcube-php-compat`.
 - Errors: `ResumableError`, under the names and with the messages of the PHP.
 - Tested on a real folder and, with `FILESYSTEM_TYPE=s3`, on a real bucket, against the Cests of
   `blackcube/resumable` and what its service and its handlers measured in `tests/support`.

@@ -463,9 +463,9 @@ dependencies = [
 
 [[package]]
 name = "blackcube-php-compat"
-version = "1.0.0"
+version = "1.1.0"
 source = "registry+https://github.com/rust-lang/crates.io-index"
-checksum = "ec0247ec5dde60334f25036aaceabcbe0d1372c1439dbd8b848fd032da1b6570"
+checksum = "53591bf5e24070f6ffdc6b2bd375667b8f8c8ebb21c3e9708da44a664b701d4a"
 
 [[package]]
 name = "blackcube-resumablejs"
