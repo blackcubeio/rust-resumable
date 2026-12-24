@@ -4,6 +4,17 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+- **To check when upgrading**: the feature `axum` is gone, with `resumable_upload_handler` and
+  `resumable_delete_handler`. They are in the crate `axum-resumablejs`, unchanged, with the route of the preview:
+  an axum application depends on it and imports the handlers from there.
+- Preview: `ResumableService::get_preview(name, original)` gives a `ResumablePreview` — the content as a stream, the
+  MIME type of the stored file, its name. An image is covered to the size of a thumbnail of the configuration, unless
+  the original is asked; any other file comes as it is stored.
+- Configuration: `ResumableConfig::get_filetype_icon_alias()`, the folder of the file type icons of the application;
+  none by default, the icons being the ones of `blackcube-fileprovider`.
+- `blackcube-fileprovider` is required in 1.1, for the thumbnails.
+- Tested against what the PHP measured in `tests/support`: 88 previews of the service over 22 stored files.
+
 ## [1.0.0] - 2026-12-24
 
 Initial release.
