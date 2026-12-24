@@ -4,6 +4,8 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.0] - 2026-12-24
+
 - **To check when upgrading**: the feature `axum` is gone, with `resumable_upload_handler` and
   `resumable_delete_handler`. They are in the crate `axum-resumablejs`, unchanged, with the route of the preview:
   an axum application depends on it and imports the handlers from there.

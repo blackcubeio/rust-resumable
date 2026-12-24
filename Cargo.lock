@@ -433,7 +433,7 @@ checksum = "53591bf5e24070f6ffdc6b2bd375667b8f8c8ebb21c3e9708da44a664b701d4a"
 
 [[package]]
 name = "blackcube-resumablejs"
-version = "1.0.0"
+version = "2.0.0"
 dependencies = [
  "blackcube-fileprovider",
  "blackcube-php-compat",

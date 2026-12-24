@@ -1,6 +1,6 @@
 [package]
 name = "blackcube-resumablejs"
-version = "1.0.0"
+version = "2.0.0"
 edition = "2024"
 rust-version = "1.99"
 description = "Blackcube Resumable: the server side of Resumable.js uploads on the temporary store of blackcube-fileprovider — chunks, assembly, deletion, preview. Port of blackcube/resumable."
