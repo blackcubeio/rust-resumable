@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [1.0.0] - 2026-12-24
+
+Initial release.
+
 - Service: `ResumableService`, the server side of Resumable.js uploads on the temporary store of
   `blackcube-fileprovider`, asynchronous (tokio) — a chunk checked and saved under `@bltmp/<identifier>/`, a file
   complete when all its chunks are in, the chunks assembled in the natural order of their names, a temporary file
