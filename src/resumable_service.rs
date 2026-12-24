@@ -3,11 +3,12 @@
 //! directory disappears. Everything goes through the [`FileProvider`] the service is built with: the temporary store
 //! is a local folder or a bucket, the service does not know which.
 
+use std::fmt;
 use std::path::{Path, PathBuf};
 use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{SystemTime, UNIX_EPOCH};
 
-use blackcube_fileprovider::{FileConfig, FileProvider, FileProviderError, Filesystem};
+use blackcube_fileprovider::{FileConfig, FileProvider, FileProviderError, FileStream, Filesystem};
 use blackcube_php_compat::php_natsort;
 use tokio::fs::OpenOptions;
 use tokio::io::{AsyncRead, AsyncReadExt, AsyncSeekExt, AsyncWriteExt};
@@ -23,8 +24,27 @@ const CHUNK_SUFFIX: &str = ".part";
 
 static ASSEMBLY_COUNT: AtomicU64 = AtomicU64::new(0);
 
+/// The preview of a file — the array `getPreview()` of the PHP returns: its content as a stream, the MIME type of
+/// the stored file and its name.
+pub struct ResumablePreview {
+    pub stream: FileStream,
+    pub mime_type: String,
+    pub filename: String,
+}
+
+impl fmt::Debug for ResumablePreview {
+    /// The stream is left out: a content is not written.
+    fn fmt(&self, formatter: &mut fmt::Formatter<'_>) -> fmt::Result {
+        formatter
+            .debug_struct("ResumablePreview")
+            .field("mime_type", &self.mime_type)
+            .field("filename", &self.filename)
+            .finish_non_exhaustive()
+    }
+}
+
 /// Service for handling Resumable.js file uploads: chunk existence check, chunk saving, assembly, temporary file
-/// deletion. A clone shares the filesystems of its original.
+/// deletion, preview. A clone shares the filesystems of its original.
 #[derive(Clone)]
 pub struct ResumableService {
     file_provider: FileProvider,
@@ -149,6 +169,37 @@ impl ResumableService {
     /// Check if a file exists: `false` for a path no filesystem of the provider is named in.
     pub async fn file_exists(&self, name: &str) -> Result<bool, ResumableError> {
         Ok(self.file_provider.can_handle(name) == true && self.file_provider.file_exists(name).await? == true)
+    }
+
+    /// Get the preview of a file: its content as a stream, the MIME type of the stored file and its name. An image
+    /// is covered to the size of a thumbnail of the configuration, unless the original is asked; any other file
+    /// comes as it is. `None` when the file does not exist.
+    ///
+    /// In the PHP, `$original` is `false` by default.
+    pub async fn get_preview(&self, name: &str, original: bool) -> Result<Option<ResumablePreview>, ResumableError> {
+        match self.file_exists(name).await? {
+            true => {
+                let mime_type = self.file_provider.mime_type(name).await?;
+                let filename = basename(name).to_string();
+                let needs_thumbnail = original == false && self.is_image(name) == true;
+                let stream = match needs_thumbnail {
+                    true => {
+                        self.file_provider
+                            .cover(self.config.get_thumbnail_width(), self.config.get_thumbnail_height())
+                            .read_stream(name)
+                            .await?
+                    }
+                    false => self.file_provider.read_stream(name).await?,
+                };
+
+                Ok(Some(ResumablePreview {
+                    stream,
+                    mime_type,
+                    filename,
+                }))
+            }
+            false => Ok(None),
+        }
     }
 
     /// Check if a file is an image, by its extension.
