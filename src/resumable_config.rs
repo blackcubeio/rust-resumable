@@ -22,8 +22,9 @@ pub struct ResumableConfig {
     pub preview_endpoint: Option<String>,
     /// The route of the deletion (`/upload/delete`).
     pub delete_endpoint: Option<String>,
-    /// Where the icons of the file types are (`<extension>.png`, `file.png` as a fallback): the preview of a file
-    /// that is not an image reads it.
+    /// The folder of the disk where the icons of the file types are (`<extension>.png`, `file.png` as a fallback),
+    /// read as it is written — the PHP ends it with a `/`: the preview of a file that is not an image answers one.
+    /// Without it, the icons are the ones of the file provider, `CacheFile::filetype_icon()`.
     pub filetype_icon_alias: Option<String>,
     /// The width of a thumbnail, in pixels.
     pub thumbnail_width: u32,
@@ -63,6 +64,12 @@ impl ResumableConfig {
     /// The route of the deletion; refused when the application did not set it.
     pub fn get_delete_endpoint(&self) -> Result<&str, ResumableError> {
         endpoint(&self.delete_endpoint, "deleteEndpoint")
+    }
+
+    /// The folder of the icons of the file types the application set; `None` where the PHP answers the folder of
+    /// the icons of its file provider (`CacheFile::FILETYPE_ICONS_PATH`): they are in the build here.
+    pub fn get_filetype_icon_alias(&self) -> Option<&str> {
+        self.filetype_icon_alias.as_deref()
     }
 
     pub fn get_thumbnail_width(&self) -> u32 {

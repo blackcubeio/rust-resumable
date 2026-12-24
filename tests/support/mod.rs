@@ -258,6 +258,26 @@ pub fn measurement() -> Value {
     serde_json::from_str(include_str!("php-resumable.json")).expect("the measurement is a JSON")
 }
 
+/// The measurement taken on the preview of the PHP — PHP 8.5, GD 2.3.3: `php-resumable-preview.json`, 22 stored
+/// files (`files`, their contents in hexadecimal under `contents`), what `ResumableService::getPreview()` gives for
+/// 88 calls (`previews`) and what `ResumablePreviewHandler` answers to 97 requests (`requests`).
+pub fn preview_measurement() -> Value {
+    serde_json::from_str(include_str!("php-resumable-preview.json")).expect("the measurement is a JSON")
+}
+
+/// A content the measurement writes in hexadecimal.
+pub fn hex(written: &str) -> Vec<u8> {
+    (0..written.len())
+        .step_by(2)
+        .map(|position| u8::from_str_radix(&written[position..position + 2], 16).expect("two hexadecimal digits"))
+        .collect()
+}
+
+/// `bin2hex()` of the PHP.
+pub fn bin2hex(bytes: &[u8]) -> String {
+    bytes.iter().map(|byte| format!("{byte:02x}")).collect()
+}
+
 /// The strings of a list of the measurement.
 pub fn strings(list: &Value) -> Vec<String> {
     list.as_array()

@@ -1,11 +1,13 @@
 //! THE DOCUMENTED EXAMPLES of blackcube/resumable — the tests of its `ResumableDocCest` (the examples of
 //! `docs/api-resumable.md`), on the provider of the Cest: `@bltmp` and `@blfs` on the filesystem `FILESYSTEM_TYPE`
-//! tells. The two cases of the preview (`testGetPreview`, `testGetPreviewReturnsNullForMissing`) come with it.
+//! tells. Where the Cest writes its `tests/data/test-image.jpg`, the JPEG of the measurement of the preview
+//! (`php-resumable-preview.json`) is written.
 
 mod support;
 
 use blackcube_fileprovider::{FileConfig, Filesystem};
 use blackcube_resumablejs::{ResumableConfig, ResumableError, ResumableService};
+use tokio::io::AsyncReadExt;
 
 #[test]
 fn resumable_config_constructor() {
@@ -157,4 +159,52 @@ fn is_image_and_is_svg() {
 
     assert!(service.is_svg("@bltmp/icon.svg") == true);
     assert!(service.is_svg("@bltmp/photo.jpg") == false);
+}
+
+#[tokio::test]
+async fn get_preview() {
+    let files = support::test_files();
+    let provider = files.create_provider();
+    let service = ResumableService::new(provider.clone(), ResumableConfig::default());
+    let measurement = support::preview_measurement();
+    let image = support::hex(
+        measurement["contents"]["jpg"]
+            .as_str()
+            .expect("the JPEG of the measurement"),
+    );
+
+    provider
+        .write("@bltmp/preview-test.jpg", &image, FileConfig::default())
+        .await
+        .expect("the file is written");
+
+    let preview = service
+        .get_preview("@bltmp/preview-test.jpg", false)
+        .await
+        .expect("the preview is given");
+    let mut preview = preview.expect("the file has a preview");
+    let mut contents = Vec::new();
+
+    preview
+        .stream
+        .read_to_end(&mut contents)
+        .await
+        .expect("the stream is read");
+
+    assert!(contents.is_empty() == false);
+    assert_eq!(preview.mime_type, "image/jpeg");
+    assert_eq!(preview.filename, "preview-test.jpg");
+}
+
+#[tokio::test]
+async fn get_preview_returns_null_for_missing() {
+    let files = support::test_files();
+    let service = ResumableService::new(files.create_provider(), ResumableConfig::default());
+
+    let preview = service
+        .get_preview("@bltmp/nonexistent.jpg", false)
+        .await
+        .expect("a missing file is no error");
+
+    assert!(preview.is_none() == true);
 }
