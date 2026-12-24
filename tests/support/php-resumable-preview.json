@@ -1,0 +1,2793 @@
+{
+    "php": "8.5.11",
+    "gd": "2.3.3",
+    "files": {
+        "@bltmp/photo.png": "png",
+        "@bltmp/photo.jpg": "jpg",
+        "@bltmp/photo.jpeg": "jpg",
+        "@bltmp/Photo.JPG": "jpg",
+        "@bltmp/anim.gif": "gif",
+        "@bltmp/photo.webp": "webp",
+        "@bltmp/icon.svg": "svg",
+        "@bltmp/Icon.SVG": "svg",
+        "@bltmp/doc.pdf": "pdf",
+        "@bltmp/Doc.PDF": "pdf",
+        "@bltmp/notes.txt": "text",
+        "@bltmp/noext": "text",
+        "@bltmp/.hidden": "text",
+        "@bltmp/archive.tar.gz": "text",
+        "@bltmp/data.unknown": "text",
+        "@bltmp/fake.png": "text",
+        "@bltmp/fake.svg": "text",
+        "@bltmp/sub/dir/photo.png": "png",
+        "@blfs/final/photo.jpg": "jpg",
+        "@blfs/final/report.pdf": "pdf",
+        "@blfs/final/été.jpg": "jpg",
+        "@blfs/final/a\"b.txt": "text"
+    },
+    "contents": {
+        "png": "89504e470d0a1a0a0000000d494844520000012c000000c80802000000ddbd4b02000000097048597300000ec400000ec401952b0e1b0000024249444154789cedd3310100200cc0b081f24947460f12057d7a660708dd3a007e67428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910622684980921664288991062268498092166428899106226849809216642889910620fd52002103d6a6fec0000000049454e44ae426082",
+        "jpg": "ffd8ffe000104a46494600010101006000600000fffe003b43524541544f523a2067642d6a7065672076312e3020287573696e6720494a47204a50454720763830292c207175616c697479203d2039300affdb0043000302020302020303030304030304050805050404050a070706080c0a0c0c0b0a0b0b0d0e12100d0e110e0b0b1016101113141515150c0f171816141812141514ffdb00430103040405040509050509140d0b0d1414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414141414ffc0001108009600c803011100021101031101ffc4001f0000010501010101010100000000000000000102030405060708090a0bffc400b5100002010303020403050504040000017d01020300041105122131410613516107227114328191a1082342b1c11552d1f02433627282090a161718191a25262728292a3435363738393a434445464748494a535455565758595a636465666768696a737475767778797a838485868788898a92939495969798999aa2a3a4a5a6a7a8a9aab2b3b4b5b6b7b8b9bac2c3c4c5c6c7c8c9cad2d3d4d5d6d7d8d9dae1e2e3e4e5e6e7e8e9eaf1f2f3f4f5f6f7f8f9faffc4001f0100030101010101010101010000000000000102030405060708090a0bffc400b51100020102040403040705040400010277000102031104052131061241510761711322328108144291a1b1c109233352f0156272d10a162434e125f11718191a262728292a35363738393a434445464748494a535455565758595a636465666768696a737475767778797a82838485868788898a92939495969798999aa2a3a4a5a6a7a8a9aab2b3b4b5b6b7b8b9bac2c3c4c5c6c7c8c9cad2d3d4d5d6d7d8d9dae2e3e4e5e6e7e8e9eaf2f3f4f5f6f7f8f9faffda000c03010002110311003f00f02afcc8fee30a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002800a002803ffd9",
+        "gif": "474946383761780050008000001c1ecc0000002c0000000078005000000271848fa9cbed0fa39cb4da8bb3debcfb0f86e24896e689a6eacab6ee0bc7f24cd7f68de7facef7fe0f0c0a87c4a2f1884c2a97cca6f3098d4aa7d4aaf58acd6ab7dcaef70b0e8bc7e4b2f98c4eabd7ecb6fb0d8fcbe7f4bafd8ecfebf7fcbeff0f182838485868788898a8b8c8d8e8d85000003b",
+        "webp": "524946466800000057454250565038205c0000009006009d012aa0005a003e31188b44a221a1104400200304b4b770ba4cb80fc000009edb117882a39ed88bc4151cf6c45e20a8e7b622f105473db116c000fefee443ffffa6cdfa6cdfa6cdffa6cdffff9e99af307f4d000000000000",
+        "svg": "3c73766720786d6c6e733d22687474703a2f2f7777772e77332e6f72672f323030302f737667222077696474683d2231303022206865696768743d22313030222076696577426f783d223020302031303020313030223e3c636972636c652063783d223530222063793d2235302220723d223430222066696c6c3d22726564222f3e3c2f7376673e",
+        "pdf": "255044462d312e340a2570726f62650a",
+        "text": "6e6f7420616e20696d61676520617420616c6c"
+    },
+    "icons": {
+        "icons/pdf.png": "89504e470d0a1a0a0000000d494844520000001000000010080200000090916836000000097048597300000ec400000ec401952b0e1b0000001749444154289163fccf401a602251fda886510d43480300402e011f909108cf0000000049454e44ae426082",
+        "icons/file.png": "89504e470d0a1a0a0000000d494844520000001000000010080200000090916836000000097048597300000ec400000ec401952b0e1b00000019494441542891636460f8cf400a602249f5a886510d434a03003e30011f8331c69b0000000049454e44ae426082",
+        "icons-without-default/pdf.png": "89504e470d0a1a0a0000000d494844520000001000000010080200000090916836000000097048597300000ec400000ec401952b0e1b000000194944415428916364f8ff9f8114c04492ea510da31a86940600494f021ea38e7aba0000000049454e44ae426082"
+    },
+    "previews": [
+        {
+            "config": "default",
+            "name": "@bltmp/photo.png",
+            "original": false,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.png",
+            "original": true,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 656,
+                "sha1": "526ba91110fb2ce2de8675d86f2602765a8e8547",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 300,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.jpg",
+            "original": true,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.jpeg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpeg",
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.jpeg",
+            "original": true,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpeg",
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/Photo.JPG",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "Photo.JPG",
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/Photo.JPG",
+            "original": true,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "Photo.JPG",
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/anim.gif",
+            "original": false,
+            "result": {
+                "mimeType": "image/gif",
+                "filename": "anim.gif",
+                "length": 303,
+                "sha1": "4e29439337fb8cc4e704c0853ccce6d4a4715e3a",
+                "head": "474946383961c800c8008000",
+                "width": 200,
+                "height": 200,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/anim.gif",
+            "original": true,
+            "result": {
+                "mimeType": "image/gif",
+                "filename": "anim.gif",
+                "length": 146,
+                "sha1": "c71614b8fc29d796fcc521320a32e2795d8bf73c",
+                "head": "474946383761780050008000",
+                "width": 120,
+                "height": 80,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.webp",
+            "original": false,
+            "result": {
+                "mimeType": "image/webp",
+                "filename": "photo.webp",
+                "length": 162,
+                "sha1": "941b1499612cb732053ebbe4e09ca37f90dbc4e2",
+                "head": "524946469a00000057454250",
+                "width": 200,
+                "height": 200,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/photo.webp",
+            "original": true,
+            "result": {
+                "mimeType": "image/webp",
+                "filename": "photo.webp",
+                "length": 112,
+                "sha1": "8a896d2149afc8031f21009deccc083ba1a86f77",
+                "head": "524946466800000057454250",
+                "width": 160,
+                "height": 90,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/icon.svg",
+            "original": false,
+            "result": {
+                "mimeType": "image/svg+xml",
+                "filename": "icon.svg",
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/icon.svg",
+            "original": true,
+            "result": {
+                "mimeType": "image/svg+xml",
+                "filename": "icon.svg",
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/Icon.SVG",
+            "original": false,
+            "result": {
+                "mimeType": "image/svg+xml",
+                "filename": "Icon.SVG",
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/Icon.SVG",
+            "original": true,
+            "result": {
+                "mimeType": "image/svg+xml",
+                "filename": "Icon.SVG",
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/doc.pdf",
+            "original": false,
+            "result": {
+                "mimeType": "application/pdf",
+                "filename": "doc.pdf",
+                "length": 16,
+                "sha1": "1269ae55ed2be6a45d53a5ffdd55a76e71f62d56",
+                "head": "255044462d312e340a257072"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/doc.pdf",
+            "original": true,
+            "result": {
+                "mimeType": "application/pdf",
+                "filename": "doc.pdf",
+                "length": 16,
+                "sha1": "1269ae55ed2be6a45d53a5ffdd55a76e71f62d56",
+                "head": "255044462d312e340a257072"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/Doc.PDF",
+            "original": false,
+            "result": {
+                "mimeType": "application/pdf",
+                "filename": "Doc.PDF",
+                "length": 16,
+                "sha1": "1269ae55ed2be6a45d53a5ffdd55a76e71f62d56",
+                "head": "255044462d312e340a257072"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/Doc.PDF",
+            "original": true,
+            "result": {
+                "mimeType": "application/pdf",
+                "filename": "Doc.PDF",
+                "length": 16,
+                "sha1": "1269ae55ed2be6a45d53a5ffdd55a76e71f62d56",
+                "head": "255044462d312e340a257072"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/notes.txt",
+            "original": false,
+            "result": {
+                "mimeType": "text/plain",
+                "filename": "notes.txt",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/notes.txt",
+            "original": true,
+            "result": {
+                "mimeType": "text/plain",
+                "filename": "notes.txt",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/noext",
+            "original": false,
+            "error": {
+                "name": "UnableToRetrieveMetadata",
+                "message": "Unable to retrieve the mime_type for file at location: noext. "
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/noext",
+            "original": true,
+            "error": {
+                "name": "UnableToRetrieveMetadata",
+                "message": "Unable to retrieve the mime_type for file at location: noext. "
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/.hidden",
+            "original": false,
+            "error": {
+                "name": "UnableToRetrieveMetadata",
+                "message": "Unable to retrieve the mime_type for file at location: .hidden. "
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/.hidden",
+            "original": true,
+            "error": {
+                "name": "UnableToRetrieveMetadata",
+                "message": "Unable to retrieve the mime_type for file at location: .hidden. "
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/archive.tar.gz",
+            "original": false,
+            "result": {
+                "mimeType": "application/gzip",
+                "filename": "archive.tar.gz",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/archive.tar.gz",
+            "original": true,
+            "result": {
+                "mimeType": "application/gzip",
+                "filename": "archive.tar.gz",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/data.unknown",
+            "original": false,
+            "error": {
+                "name": "UnableToRetrieveMetadata",
+                "message": "Unable to retrieve the mime_type for file at location: data.unknown. "
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/data.unknown",
+            "original": true,
+            "error": {
+                "name": "UnableToRetrieveMetadata",
+                "message": "Unable to retrieve the mime_type for file at location: data.unknown. "
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/fake.png",
+            "original": false,
+            "error": {
+                "name": "DecoderException",
+                "message": "Unable to decode input"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/fake.png",
+            "original": true,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "fake.png",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/fake.svg",
+            "original": false,
+            "result": {
+                "mimeType": "image/svg+xml",
+                "filename": "fake.svg",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/fake.svg",
+            "original": true,
+            "result": {
+                "mimeType": "image/svg+xml",
+                "filename": "fake.svg",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/sub/dir/photo.png",
+            "original": false,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/sub/dir/photo.png",
+            "original": true,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 656,
+                "sha1": "526ba91110fb2ce2de8675d86f2602765a8e8547",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 300,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/photo.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/photo.jpg",
+            "original": true,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/report.pdf",
+            "original": false,
+            "result": {
+                "mimeType": "application/pdf",
+                "filename": "report.pdf",
+                "length": 16,
+                "sha1": "1269ae55ed2be6a45d53a5ffdd55a76e71f62d56",
+                "head": "255044462d312e340a257072"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/report.pdf",
+            "original": true,
+            "result": {
+                "mimeType": "application/pdf",
+                "filename": "report.pdf",
+                "length": 16,
+                "sha1": "1269ae55ed2be6a45d53a5ffdd55a76e71f62d56",
+                "head": "255044462d312e340a257072"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/été.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "été.jpg",
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/été.jpg",
+            "original": true,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "été.jpg",
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/a\"b.txt",
+            "original": false,
+            "result": {
+                "mimeType": "text/plain",
+                "filename": "a\"b.txt",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@blfs/final/a\"b.txt",
+            "original": true,
+            "result": {
+                "mimeType": "text/plain",
+                "filename": "a\"b.txt",
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/missing.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/missing.png",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/missing.svg",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/missing.svg",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/missing.txt",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/missing.txt",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@unknown/photo.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@unknown/photo.png",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "photo.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "photo.png",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/sub",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "@bltmp/sub",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "default",
+            "name": "",
+            "original": true,
+            "result": null
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/photo.png",
+            "original": false,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 888,
+                "sha1": "d13b0be774ae241d09849891a4acf40b5ad164e9",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 320,
+                "height": 240,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/photo.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 2791,
+                "sha1": "045c0ff28cebf35177d9bd6c775b3f435e26f52c",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 320,
+                "height": 240,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/photo.jpeg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpeg",
+                "length": 2791,
+                "sha1": "045c0ff28cebf35177d9bd6c775b3f435e26f52c",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 320,
+                "height": 240,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/Photo.JPG",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "Photo.JPG",
+                "length": 2791,
+                "sha1": "045c0ff28cebf35177d9bd6c775b3f435e26f52c",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 320,
+                "height": 240,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/anim.gif",
+            "original": false,
+            "result": {
+                "mimeType": "image/gif",
+                "filename": "anim.gif",
+                "length": 426,
+                "sha1": "0f77f925df7c482e675e3fddba2c11b4659aa672",
+                "head": "4749463839614001f0008000",
+                "width": 320,
+                "height": 240,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/photo.webp",
+            "original": false,
+            "result": {
+                "mimeType": "image/webp",
+                "filename": "photo.webp",
+                "length": 222,
+                "sha1": "4113dc733f1e566555ebdaa4336511bd6e361a89",
+                "head": "52494646d600000057454250",
+                "width": 320,
+                "height": 240,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/fake.png",
+            "original": false,
+            "error": {
+                "name": "DecoderException",
+                "message": "Unable to decode input"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/sub/dir/photo.png",
+            "original": false,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 888,
+                "sha1": "d13b0be774ae241d09849891a4acf40b5ad164e9",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 320,
+                "height": 240,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@blfs/final/photo.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 2791,
+                "sha1": "045c0ff28cebf35177d9bd6c775b3f435e26f52c",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 320,
+                "height": 240,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@blfs/final/été.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "été.jpg",
+                "length": 2791,
+                "sha1": "045c0ff28cebf35177d9bd6c775b3f435e26f52c",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 320,
+                "height": 240,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "sized",
+            "name": "@bltmp/missing.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "sized",
+            "name": "@unknown/photo.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "sized",
+            "name": "photo.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/photo.png",
+            "original": false,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 240,
+                "sha1": "e137759a7cd5f81beaf9e8b112967f8737e9c283",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 50,
+                "height": 120,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/photo.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 875,
+                "sha1": "bd8d35b0bbd2d9864e209311792ec3c406763ccf",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 50,
+                "height": 120,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/photo.jpeg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpeg",
+                "length": 875,
+                "sha1": "bd8d35b0bbd2d9864e209311792ec3c406763ccf",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 50,
+                "height": 120,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/Photo.JPG",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "Photo.JPG",
+                "length": 875,
+                "sha1": "bd8d35b0bbd2d9864e209311792ec3c406763ccf",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 50,
+                "height": 120,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/anim.gif",
+            "original": false,
+            "result": {
+                "mimeType": "image/gif",
+                "filename": "anim.gif",
+                "length": 126,
+                "sha1": "ddaed69ac87a19df6e013cc37401e239e9b5d515",
+                "head": "474946383961320078008000",
+                "width": 50,
+                "height": 120,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/photo.webp",
+            "original": false,
+            "result": {
+                "mimeType": "image/webp",
+                "filename": "photo.webp",
+                "length": 98,
+                "sha1": "272f3926784464d23ac965042ef648f839ad10c2",
+                "head": "524946465a00000057454250",
+                "width": 50,
+                "height": 120,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/fake.png",
+            "original": false,
+            "error": {
+                "name": "DecoderException",
+                "message": "Unable to decode input"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/sub/dir/photo.png",
+            "original": false,
+            "result": {
+                "mimeType": "image/png",
+                "filename": "photo.png",
+                "length": 240,
+                "sha1": "e137759a7cd5f81beaf9e8b112967f8737e9c283",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 50,
+                "height": 120,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@blfs/final/photo.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "photo.jpg",
+                "length": 875,
+                "sha1": "bd8d35b0bbd2d9864e209311792ec3c406763ccf",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 50,
+                "height": 120,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@blfs/final/été.jpg",
+            "original": false,
+            "result": {
+                "mimeType": "image/jpeg",
+                "filename": "été.jpg",
+                "length": 875,
+                "sha1": "bd8d35b0bbd2d9864e209311792ec3c406763ccf",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 50,
+                "height": 120,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "narrow",
+            "name": "@bltmp/missing.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "narrow",
+            "name": "@unknown/photo.png",
+            "original": false,
+            "result": null
+        },
+        {
+            "config": "narrow",
+            "name": "photo.png",
+            "original": false,
+            "result": null
+        }
+    ],
+    "requests": [
+        {
+            "config": "default",
+            "query": [],
+            "answer": {
+                "status": 400,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": ""
+            },
+            "answer": {
+                "status": 400,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "original": "1"
+            },
+            "answer": {
+                "status": 400,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "file": "@bltmp/photo.png"
+            },
+            "answer": {
+                "status": 400,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 656,
+                "sha1": "526ba91110fb2ce2de8675d86f2602765a8e8547",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 300,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.jpg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.jpg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.jpeg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpeg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.jpeg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpeg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/Photo.JPG"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"Photo.JPG\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/Photo.JPG",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"Photo.JPG\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/anim.gif"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"anim.gif\"",
+                    "content-type": "image/gif"
+                },
+                "length": 303,
+                "sha1": "4e29439337fb8cc4e704c0853ccce6d4a4715e3a",
+                "head": "474946383961c800c8008000",
+                "width": 200,
+                "height": 200,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/anim.gif",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"anim.gif\"",
+                    "content-type": "image/gif"
+                },
+                "length": 146,
+                "sha1": "c71614b8fc29d796fcc521320a32e2795d8bf73c",
+                "head": "474946383761780050008000",
+                "width": 120,
+                "height": 80,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.webp"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.webp\"",
+                    "content-type": "image/webp"
+                },
+                "length": 162,
+                "sha1": "941b1499612cb732053ebbe4e09ca37f90dbc4e2",
+                "head": "524946469a00000057454250",
+                "width": 200,
+                "height": 200,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.webp",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.webp\"",
+                    "content-type": "image/webp"
+                },
+                "length": 112,
+                "sha1": "8a896d2149afc8031f21009deccc083ba1a86f77",
+                "head": "524946466800000057454250",
+                "width": 160,
+                "height": 90,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/icon.svg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/icon.svg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/Icon.SVG"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"Icon.SVG\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/Icon.SVG",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"Icon.SVG\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/doc.pdf"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/doc.pdf",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/Doc.PDF"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/Doc.PDF",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/notes.txt"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/notes.txt",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/noext"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/noext",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/.hidden"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/.hidden",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/archive.tar.gz"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/archive.tar.gz",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/data.unknown"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/data.unknown",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/fake.png"
+            },
+            "error": {
+                "name": "DecoderException",
+                "message": "Unable to decode input"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/fake.png",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"fake.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/fake.svg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"fake.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/fake.svg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"fake.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 19,
+                "sha1": "6c7cc4183a3cd05785f45dfd79dcc4f733608278",
+                "head": "6e6f7420616e20696d616765"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/sub/dir/photo.png"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/sub/dir/photo.png",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 656,
+                "sha1": "526ba91110fb2ce2de8675d86f2602765a8e8547",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 300,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/photo.jpg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/photo.jpg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/report.pdf"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/report.pdf",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/été.jpg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"été.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1785,
+                "sha1": "3f3abf41d832fac4456451032f02bd0ed7551e33",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 200,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/été.jpg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"été.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 1522,
+                "sha1": "f272d9b7acd9d82107a94ce282fd067da17bbd10",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 200,
+                "height": 150,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/a\"b.txt"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@blfs/final/a\"b.txt",
+                "original": "1"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "2881",
+                    "content-type": "image/png"
+                },
+                "length": 2881,
+                "sha1": "166a0762dc07cdf4ae39df762aeaa0850bfd5807",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/missing.png"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/missing.png",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/missing.svg"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/missing.svg",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/missing.txt"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/missing.txt",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@unknown/photo.png"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@unknown/photo.png",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "photo.png"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "photo.png",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/sub"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/sub",
+                "original": "1"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": "0"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": ""
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": "true"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": "01"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": "1 "
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "default",
+            "query": {
+                "name": "@bltmp/photo.png",
+                "original": "yes"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "sized",
+            "query": {
+                "name": "@bltmp/photo.png"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 888,
+                "sha1": "d13b0be774ae241d09849891a4acf40b5ad164e9",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 320,
+                "height": 240,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "sized",
+            "query": {
+                "name": "@bltmp/photo.jpg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.jpg\"",
+                    "content-type": "image/jpeg"
+                },
+                "length": 2791,
+                "sha1": "045c0ff28cebf35177d9bd6c775b3f435e26f52c",
+                "head": "ffd8ffe000104a4649460001",
+                "width": 320,
+                "height": 240,
+                "mime": "image/jpeg"
+            }
+        },
+        {
+            "config": "sized",
+            "query": {
+                "name": "@bltmp/anim.gif"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"anim.gif\"",
+                    "content-type": "image/gif"
+                },
+                "length": 426,
+                "sha1": "0f77f925df7c482e675e3fddba2c11b4659aa672",
+                "head": "4749463839614001f0008000",
+                "width": 320,
+                "height": 240,
+                "mime": "image/gif"
+            }
+        },
+        {
+            "config": "sized",
+            "query": {
+                "name": "@bltmp/photo.webp"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.webp\"",
+                    "content-type": "image/webp"
+                },
+                "length": 222,
+                "sha1": "4113dc733f1e566555ebdaa4336511bd6e361a89",
+                "head": "52494646d600000057454250",
+                "width": 320,
+                "height": 240,
+                "mime": "image/webp"
+            }
+        },
+        {
+            "config": "sized",
+            "query": {
+                "name": "@bltmp/icon.svg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "sized",
+            "query": {
+                "name": "@bltmp/doc.pdf"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "3879",
+                    "content-type": "image/png"
+                },
+                "length": 3879,
+                "sha1": "5c0a3e9fea854f631890284ca0fbbbf75995c018",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 128,
+                "height": 128,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/doc.pdf"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "101",
+                    "content-type": "image/png"
+                },
+                "length": 101,
+                "sha1": "37d0148a50944127028f6700e122fd35bf06db45",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 16,
+                "height": 16,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/Doc.PDF"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "101",
+                    "content-type": "image/png"
+                },
+                "length": 101,
+                "sha1": "37d0148a50944127028f6700e122fd35bf06db45",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 16,
+                "height": 16,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/notes.txt"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "103",
+                    "content-type": "image/png"
+                },
+                "length": 103,
+                "sha1": "45bdb5e50132bfed95bff2d150951e1a735640ba",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 16,
+                "height": 16,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/noext"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "103",
+                    "content-type": "image/png"
+                },
+                "length": 103,
+                "sha1": "45bdb5e50132bfed95bff2d150951e1a735640ba",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 16,
+                "height": 16,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/photo.png"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/icon.svg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "icons",
+            "query": {
+                "name": "@bltmp/missing.txt"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/doc.pdf"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "103",
+                    "content-type": "image/png"
+                },
+                "length": 103,
+                "sha1": "fa0f844239f20a973e091b15c8c3c7abfc4bd200",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 16,
+                "height": 16,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/Doc.PDF"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.png\"",
+                    "content-length": "103",
+                    "content-type": "image/png"
+                },
+                "length": 103,
+                "sha1": "fa0f844239f20a973e091b15c8c3c7abfc4bd200",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 16,
+                "height": 16,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/notes.txt"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/noext"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/photo.png"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/icon.svg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "iconsWithoutDefault",
+            "query": {
+                "name": "@bltmp/missing.txt"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/doc.pdf"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/Doc.PDF"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/notes.txt"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/noext"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/photo.png"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"photo.png\"",
+                    "content-type": "image/png"
+                },
+                "length": 612,
+                "sha1": "2db4ad3587879489ae0ea91a1f90b40dfa1fc406",
+                "head": "89504e470d0a1a0a0000000d",
+                "width": 200,
+                "height": 200,
+                "mime": "image/png"
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/icon.svg"
+            },
+            "answer": {
+                "status": 200,
+                "headers": {
+                    "content-disposition": "inline; filename=\"icon.svg\"",
+                    "content-type": "image/svg+xml"
+                },
+                "length": 136,
+                "sha1": "069bbcdc1c8630cf863baa3fc588e37f520ef876",
+                "head": "3c73766720786d6c6e733d22",
+                "width": 100,
+                "height": 100,
+                "mime": "image/svg+xml"
+            }
+        },
+        {
+            "config": "missingIcons",
+            "query": {
+                "name": "@bltmp/missing.txt"
+            },
+            "answer": {
+                "status": 404,
+                "headers": [],
+                "length": 0,
+                "sha1": "da39a3ee5e6b4b0d3255bfef95601890afd80709",
+                "head": ""
+            }
+        }
+    ],
+    "configs": {
+        "default": {
+            "thumbnailWidth": 200,
+            "thumbnailHeight": 200,
+            "filetypeIconAlias": null
+        },
+        "sized": {
+            "thumbnailWidth": 320,
+            "thumbnailHeight": 240,
+            "filetypeIconAlias": null
+        },
+        "narrow": {
+            "thumbnailWidth": 50,
+            "thumbnailHeight": 120,
+            "filetypeIconAlias": null
+        },
+        "icons": {
+            "thumbnailWidth": 200,
+            "thumbnailHeight": 200,
+            "filetypeIconAlias": "@icons/"
+        },
+        "iconsWithoutDefault": {
+            "thumbnailWidth": 200,
+            "thumbnailHeight": 200,
+            "filetypeIconAlias": "@iconsWithoutDefault/"
+        },
+        "missingIcons": {
+            "thumbnailWidth": 200,
+            "thumbnailHeight": 200,
+            "filetypeIconAlias": "@missingIcons/"
+        }
+    }
+}

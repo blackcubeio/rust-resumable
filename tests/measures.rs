@@ -119,6 +119,9 @@ fn config_answers_as_the_php_answers() {
         ])),
     );
 
+    // The PHP answers the folder of the icons of its file provider: they are in the build here, no folder is told.
+    assert_eq!(config.get_filetype_icon_alias(), None);
+
     // The PHP goes on with where its configuration is set: the message stops before it here.
     for (name, endpoint) in [
         ("configUploadEndpointMissing", config.get_upload_endpoint()),
@@ -153,7 +156,7 @@ fn config_answers_as_the_php_answers() {
             config.get_upload_endpoint().expect("the upload endpoint"),
             config.get_preview_endpoint().expect("the preview endpoint"),
             config.get_delete_endpoint().expect("the delete endpoint"),
-            config.filetype_icon_alias,
+            config.get_filetype_icon_alias(),
             config.get_thumbnail_width(),
             config.get_thumbnail_height()
         ])),
