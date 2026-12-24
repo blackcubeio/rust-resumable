@@ -6,7 +6,8 @@
 mod support;
 
 use blackcube_fileprovider::{FileConfig, FileProvider, Filesystem};
-use blackcube_resumablejs::{ResumableConfig, ResumableError, ResumableService, natsort};
+use blackcube_php_compat::php_natsort;
+use blackcube_resumablejs::{ResumableConfig, ResumableError, ResumableService};
 use serde_json::{Value, json};
 
 /// A case of the measurement.
@@ -65,6 +66,7 @@ fn clean_filename_gives_what_the_php_gives() {
     }
 }
 
+/// The order the chunks are assembled in: `php_natsort` of `blackcube-php-compat`, on the names this package measured.
 #[test]
 fn natsort_sorts_as_the_php_sorts() {
     let measurement = support::measurement();
@@ -75,7 +77,7 @@ fn natsort_sorts_as_the_php_sorts() {
     for set in sets {
         let mut names = support::strings(&set["names"]);
 
-        natsort(&mut names);
+        php_natsort(&mut names);
 
         assert_eq!(names, support::strings(&set["sorted"]), "{}", set["set"]);
     }

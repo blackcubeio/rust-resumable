@@ -67,7 +67,7 @@ store is the application's job (`move_file()` of `blackcube-fileprovider`).
 | Service | `ResumableService`: `chunk_exists()`, `save_chunk()`, `is_complete()`, `assemble()`, `delete_tmp_file()`, `file_exists()`, `is_image()`, `is_svg()`, `get_tmp_prefix()`, `get_config()` |
 | Configuration | `ResumableConfig`: `chunk_size`, `upload_endpoint`, `preview_endpoint`, `delete_endpoint`, `filetype_icon_alias`, `thumbnail_width`, `thumbnail_height`, their getters, and `clean_filename()` |
 | Routes | `resumable_upload_handler`, `resumable_delete_handler` — feature `axum` |
-| Order | `natsort()`: the order the chunks are assembled in, the one of PHP |
+| Order | the chunks are assembled in the natural order of PHP: `php_natsort()` of `blackcube-php-compat` |
 | Errors | `ResumableError`, under the names and with the messages of the PHP |
 
 ## Configuration
@@ -160,6 +160,7 @@ What `ResumableService` and the handlers of the PHP were measured to answer:
 | [`@blackcube/resumablejs`](https://www.npmjs.com/package/@blackcube/resumablejs) ([GitHub](https://github.com/blackcubeio/nodejs-resumablejs)) | the same answers for a Node application, without the preview |
 | [`@blackcube/aurelia-bridge-resumablejs`](https://www.npmjs.com/package/@blackcube/aurelia-bridge-resumablejs) ([GitHub](https://github.com/blackcubeio/aurelia-bridge-resumablejs)) | the client, Aurelia 2 |
 | [`blackcube-fileprovider`](https://crates.io/crates/blackcube-fileprovider) ([GitHub](https://github.com/blackcubeio/rust-fileprovider)) | the filesystems under aliases this crate stores its chunks in |
+| [`blackcube-php-compat`](https://crates.io/crates/blackcube-php-compat) ([GitHub](https://github.com/blackcubeio/rust-php-compat)) | the natural order of the chunks (`php_natsort`) and the cast of a chunk number (`php_integer`) |
 
 ## Tests
 

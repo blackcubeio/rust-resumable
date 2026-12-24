@@ -8,11 +8,11 @@ use std::sync::atomic::{AtomicU64, Ordering};
 use std::time::{SystemTime, UNIX_EPOCH};
 
 use blackcube_fileprovider::{FileConfig, FileProvider, FileProviderError, Filesystem};
+use blackcube_php_compat::php_natsort;
 use tokio::fs::OpenOptions;
 use tokio::io::{AsyncRead, AsyncReadExt, AsyncSeekExt, AsyncWriteExt};
 
 use crate::error::ResumableError;
-use crate::natural_order::natsort;
 use crate::resumable_config::ResumableConfig;
 
 const IMAGE_EXTENSIONS: [&str; 6] = ["png", "jpg", "jpeg", "gif", "webp", "avif"];
@@ -99,7 +99,7 @@ impl ResumableService {
 
     /// Assemble all chunks into the final file, `@bltmp/<clean name>`, and delete their directory. The chunks are
     /// the files of the directory whose name starts with `<filename>.part`, in the natural order of their names
-    /// ([`natsort`]): they are put end to end in a file of the local temporary folder — the `php://temp` of the PHP
+    /// ([`php_natsort`]): they are put end to end in a file of the local temporary folder — the `php://temp` of the PHP
     /// —, written to the store as one stream.
     ///
     /// Returns the final filename, cleaned.
@@ -118,7 +118,7 @@ impl ResumableService {
             .filter(|chunk_file| chunk_file.starts_with(&chunk_prefix) == true)
             .collect::<Vec<String>>();
 
-        natsort(&mut chunk_files);
+        php_natsort(&mut chunk_files);
 
         let assembled_path = assembled_path();
         let written = self
