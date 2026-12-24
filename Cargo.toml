@@ -1,0 +1,60 @@
+[package]
+name = "blackcube-resumablejs"
+version = "1.0.0"
+edition = "2024"
+rust-version = "1.99"
+description = "Blackcube Resumable: the server side of Resumable.js uploads on the temporary store of blackcube-fileprovider — chunks, assembly, deletion — and its axum handlers. Port of blackcube/resumable."
+authors = ["Philippe Gaultier <philippe@blackcube.io>"]
+license = "BSD-3-Clause"
+homepage = "https://github.com/blackcubeio/rust-resumable"
+repository = "https://github.com/blackcubeio/rust-resumable"
+readme = "README.md"
+keywords = ["upload", "resumable", "chunks", "axum", "files"]
+categories = ["web-programming::http-server", "filesystem", "asynchronous"]
+include = ["src/**", "tests/*.rs", "tests/support/**", "README.md", "CHANGELOG.md", "LICENSE.md"]
+
+[package.metadata.docs.rs]
+# docs.rs ne construit que les features par défaut : sans cela les handlers axum n'y sont pas documentés.
+all-features = true
+
+[features]
+# Les handlers des routes (upload par morceaux, suppression), que l'application axum monte elle-même si elle le
+# souhaite — les `Handlers` du PHP.
+axum = ["dep:axum", "dep:serde_json", "dep:tracing"]
+
+[dependencies]
+axum = { version = "0.8", default-features = false, features = ["multipart", "query"], optional = true }
+blackcube-fileprovider = "1.0"
+# Le `natsort()` du PHP sur les noms des morceaux à assembler, son `(int)` sur les numéros de morceau d'une requête.
+blackcube-php-compat = "1.1"
+serde_json = { version = "1", optional = true }
+tokio = { version = "1", features = ["fs", "io-util"] }
+tracing = { version = "0.1", optional = true }
+
+[dev-dependencies]
+axum = { version = "0.8", default-features = false, features = ["multipart", "query"] }
+blackcube-fileprovider = { version = "1.0", features = ["s3"] }
+dotenvy = "0.15"
+serde_json = "1"
+tokio = { version = "1", features = ["macros", "rt-multi-thread"] }
+tower = { version = "0.5", features = ["util"] }
+
+[[test]]
+name = "resumable_upload"
+required-features = ["axum"]
+
+[[test]]
+name = "resumable_delete"
+required-features = ["axum"]
+
+[[test]]
+name = "resumable_flow"
+required-features = ["axum"]
+
+[[test]]
+name = "requests_measures"
+required-features = ["axum"]
+
+[lints.clippy]
+# Signature Blackcube : comparaison explicite (`x == false`), jamais `!x`.
+bool_comparison = "allow"
