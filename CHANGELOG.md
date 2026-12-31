@@ -4,6 +4,10 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+## [2.0.1] - 2026-12-31
+
+- Documentation: `docs/` for developers and `llm-doc/` for LLMs, shipped in the crate.
+
 ## [2.0.0] - 2026-12-24
 
 - **To check when upgrading**: the feature `axum` is gone, with `resumable_upload_handler` and
