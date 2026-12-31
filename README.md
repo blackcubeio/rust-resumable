@@ -8,6 +8,10 @@ same names — measured against the PHP. Asynchronous, on tokio.
 The routes for an axum application are **`axum-resumablejs`**. Its client side is
 **`@blackcube/aurelia-bridge-resumablejs`** (the `blak-upload` attribute).
 
+Documentation: [docs/](https://github.com/blackcubeio/rust-resumable/blob/main/docs/index.md) for developers,
+[llm-doc/](https://github.com/blackcubeio/rust-resumable/blob/main/llm-doc/index.md) for LLMs — both shipped in the
+crate as well.
+
 ## Installation
 
 ```toml

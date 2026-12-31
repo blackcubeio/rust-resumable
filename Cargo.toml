@@ -1,6 +1,6 @@
 [package]
 name = "blackcube-resumablejs"
-version = "2.0.0"
+version = "2.0.1"
 edition = "2024"
 rust-version = "1.99"
 description = "Blackcube Resumable: the server side of Resumable.js uploads on the temporary store of blackcube-fileprovider — chunks, assembly, deletion, preview. Port of blackcube/resumable."
@@ -11,7 +11,7 @@ repository = "https://github.com/blackcubeio/rust-resumable"
 readme = "README.md"
 keywords = ["upload", "resumable", "chunks", "preview", "files"]
 categories = ["web-programming::http-server", "filesystem", "asynchronous"]
-include = ["src/**", "tests/*.rs", "tests/support/**", "README.md", "CHANGELOG.md", "LICENSE.md"]
+include = ["src/**", "tests/*.rs", "tests/support/**", "docs/**", "llm-doc/**", "README.md", "CHANGELOG.md", "LICENSE.md"]
 
 [dependencies]
 # Le magasin temporaire, et la vignette d'une image (`cover()`) pour l'aperçu.
